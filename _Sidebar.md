@@ -1,1 +1,1 @@
-#[Home](_Home)
+#[Home](Home)
