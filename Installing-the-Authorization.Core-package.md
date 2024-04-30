@@ -4,9 +4,9 @@ To create a new ASP.NET Core Web Application with authentication, see
 To add authentication to an existing ASP.NET Core Application, see 
 [Scaffold Identity in ASP.NET Core projects](https://learn.microsoft.com/en-gb/aspnet/core/security/authentication/scaffold-identity?view=aspnetcore-8.0&tabs=visual-studio#scaffold-identity-into-a-razor-project-without-existing-authorization).
 
-The following sections show how to install and configure the Authorization.Core package.
+The following sections show how to install and configure the `CRFricke.Authorization.Core` package.
 
-### Install the `CRFricke.Authorization.Core` package
+### Install the package
 
 - Via dotnet CLI:
 
