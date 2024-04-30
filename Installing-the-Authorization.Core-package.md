@@ -84,4 +84,4 @@ must be `AuthUser` (or the name of your derived class; in this case, "Applicatio
 At this point you should be able build your project and still be able to log in.
 
 Now that the Authorization.Core package is installed, it is time to 
-[configure your roles and users](core/Configure-Core-Roles-and-Users.md)
+[configure your roles and users](Configure-Core-Roles-and-Users.md)
