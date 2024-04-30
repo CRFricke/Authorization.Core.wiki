@@ -14,6 +14,6 @@ provide similar functionality for your application.
 If you will be installing the Authorization.Core.UI package, you can skip ahead to that section. 
 Otherwise, you can use the following steps to install and configure the Core package.
 
-1. [Install the Authorization.Core package](Install-Core-Package.md)
+1. [Install the Authorization.Core package](Installing-the-Authorization.Core-package)
 2. [Configure your Roles and Users](Configure-Roles-and-Users.md)
 3. [Testing and Enforcing Authorization](Enforcing-Authorization.md)
