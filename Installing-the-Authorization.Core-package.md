@@ -1,8 +1,8 @@
 This section assumes that ASP.NET Core Identity is already installed and you can successfully log in. 
 To create a new ASP.NET Core Web Application with authentication, see 
-[Create a Web app with authentication](https://learn.microsoft.com/en-gb/aspnet/core/security/authentication/identity?view=aspnetcore-6.0&tabs=visual-studio#create-a-web-app-with-authentication).
+[Create a Web app with authentication](https://learn.microsoft.com/en-gb/aspnet/core/security/authentication/identity?view=aspnetcore-8.0&tabs=visual-studio#create-a-web-app-with-authentication).
 To add authentication to an existing ASP.NET Core Application, see 
-[Scaffold Identity in ASP.NET Core projects](https://docs.microsoft.com/en-gb/aspnet/core/security/authentication/scaffold-identity?view=aspnetcore-6.0&tabs=visual-studio#scaffold-identity-into-a-razor-project-without-existing-authorization).
+[Scaffold Identity in ASP.NET Core projects](https://learn.microsoft.com/en-gb/aspnet/core/security/authentication/scaffold-identity?view=aspnetcore-8.0&tabs=visual-studio#scaffold-identity-into-a-razor-project-without-existing-authorization).
 
 The following sections show how to install and configure the Authorization.Core package.
 
