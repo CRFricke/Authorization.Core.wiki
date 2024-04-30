@@ -1,4 +1,4 @@
-## Welcome to the wiki for the Authorization.Core repo.
+## Welcome to the wiki for the Authorization.Core repository.
 
 The Authorization.Core package provides an efficient implementation of a rights-based authorization 
 framework that sits on top of Microsoft's ASP.NET Core Identity Framework. The package can be used 
