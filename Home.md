@@ -10,5 +10,5 @@ application's Users and Roles.
 The following wiki sections describe the installation, configuration, and use of these packages.
 * [The Authorization.Core Package](The-Authorization.Core-Package)
 * [The Authorization.Core.UI Package](The-Authorization.Core.UI-Package)
-* [The Role Management User Interface](Role-Management-User-Interface)
-* [The User Management User Interface](User-Management-User-Interface)
+  * [The Role Management User Interface](Role-Management-User-Interface)
+  * [The User Management User Interface](User-Management-User-Interface)
