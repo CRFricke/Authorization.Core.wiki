@@ -13,9 +13,9 @@ The following links are available on this page:
 |**Link**|**Action**|
 |---|---|
 |Create New| Displays the Create Role page which is used to configure a new Role.|
-|&nbsp;&nbsp;&nbsp;&nbsp;![Edit](images/pencil-square.svg)|Displays the Edit Role page which is used to edit the associated Role.|
-|&nbsp;&nbsp;&nbsp;&nbsp;![View](images/binoculars.svg)|Displays the Role Details page which is used to view the details of the associated Role.|
-|&nbsp;&nbsp;&nbsp;&nbsp;![Delete](images/trash.svg)|Displays the Delete Role page which can be used to delete the associated Role.|
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Edit](images/pencil-square.svg)|Displays the Edit Role page which is used to edit the associated Role.|
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![View](images/binoculars.svg)|Displays the Role Details page which is used to view the details of the associated Role.|
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Delete](images/trash.svg)|Displays the Delete Role page which can be used to delete the associated Role.|
 
 &nbsp;
 ![Role Management Page](images/RoleManagement.png)
