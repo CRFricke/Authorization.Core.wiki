@@ -8,7 +8,7 @@ The following steps can be used to install and configure the package.
 
 1. [Installing the Authorization.Core.UI package](Installing-the-Authorization.Core.UI-package)
 2. [Configure your Roles and Users](Configure-UI-Roles-and-Users)
-3. [Testing and Enforcing Authorization](Enforcing-Authorization)
+3. [Enforcing Authorization](Enforcing-Authorization)
 
 The following sections describe the UI package's management pages.
 
