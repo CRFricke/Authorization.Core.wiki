@@ -1,5 +1,3 @@
-## Configuring Your Roles and Users
-
 The Authorization.Core package makes use of ASP.NET Core Identity's `IdentityRoleClaim` class which
 maps a set of user defined claims to an `IdentityRole`. The `IdentityUserClaim` class is used to 
 map one or more of these `IdentityRole` entities to an `IdentityUser`.
