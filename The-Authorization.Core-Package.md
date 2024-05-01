@@ -15,5 +15,5 @@ If you will be installing the Authorization.Core.UI package, you can skip ahead 
 Otherwise, you can use the following steps to install and configure the Core package.
 
 1. [Install the Authorization.Core package](Installing-the-Authorization.Core-package)
-2. [Configure your Roles and Users](Configuring-Roles-and-Users.md)
-3. [Testing and Enforcing Authorization](Enforcing-Authorization.md)
+2. [Configure your Roles and Users](Configuring-Roles-and-Users)
+3. [Testing and Enforcing Authorization](Enforcing-Authorization)
