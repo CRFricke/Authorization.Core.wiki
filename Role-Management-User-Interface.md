@@ -3,8 +3,8 @@ Each Role defines a collection of access right claims that control what a partic
 are allowed to do.
 
 The following pages comprise the Role Management User Interface:
-* Role Management
-* Create Role
-* Edit Role
-* Role Details
-* Delete Role
+* [Role Management](Role-Management-Page)
+* [Create Role](Create-Role-Page)
+* [Edit Role](Edit-Role-Page)
+* [Role Details](Role-Details-Page)
+* [Delete Role](Delete-Role-Page)
