@@ -209,4 +209,4 @@ public override async Task SeedDatabaseAsync(IServiceProvider serviceProvider)
 At this point you should still be able build your project and log in.
 
 Now that your Roles and Users are configured, it's time to 
-[add authorization checks to your application code](Enforcing-Authorization.md).
+[add authorization checks to your application code](Enforcing-Authorization).
