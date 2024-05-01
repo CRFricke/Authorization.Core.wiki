@@ -1,5 +1,3 @@
-﻿## Testing and Enforcing Authorization
-
 The simplest way to enforce authorization is to add the `RequiresClaims` attribute to the `PageModel` 
 (or `Controller`) class of any page that requires authorization:
 
