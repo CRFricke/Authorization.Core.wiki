@@ -18,5 +18,4 @@ The following links are available on this page:
 |Delete|Displays the Delete Role page which can be used to delete the associated Role.|
 
 &nbsp;
-&nbsp;
 ![Role Management Page](images/RoleManagement.png)
