@@ -5,4 +5,4 @@ The Search text box can be used to filter the displayed claims.
 Click the `Create` button to save the Role, or `Cancel` to return to the Role Management page without saving the Role.
 
 &nbsp;
-![Create Role Page](images/Role-Create-Page.png)
+![Create Role Page](images/CreateRole.png)
