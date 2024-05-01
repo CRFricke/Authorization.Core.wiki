@@ -11,3 +11,5 @@
   * ### [Role Management Page](Role-Management-Page)
   * ### [Create Role Page](Create-Role-Page)
   * ### [Edit Role Page](Edit-Role-Page)
+  * ### [Role Details Page](Role-Details-Page)
+  * ### [Delete Role Page](Delete-Role-Page)
