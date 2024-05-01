@@ -16,4 +16,4 @@ Otherwise, you can use the following steps to install and configure the Core pac
 
 1. [Install the Authorization.Core package](Installing-the-Authorization.Core-package)
 2. [Configure your Roles and Users](Configuring-Roles-and-Users)
-3. [Testing and Enforcing Authorization](Enforcing-Authorization)
+3. [Enforcing Authorization](Enforcing-Authorization)
