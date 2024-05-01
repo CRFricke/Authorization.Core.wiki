@@ -5,4 +5,4 @@ otherwise, the assigned claims can also be changed.
 When your changes are complete, click `Save` to save the Role, or `Cancel` to return to the Role Management page without saving the Role.
 
 &nbsp;
-![Edit Role Page](assets/EditRole.png)
+![Edit Role Page](images/EditRole.png)
