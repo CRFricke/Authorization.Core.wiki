@@ -7,10 +7,10 @@ classes that derive from `AuthDbContext` and `AuthDbContext<TUser, TRole>` respe
 The following steps can be used to install and configure the package.
 
 1. [Installing the Authorization.Core.UI package](Installing-the-Authorization.Core.UI-package)
-2. [Configure your Roles and Users](Configure-UI-Roles-and-Users.md)
-3. [Testing and Enforcing Authorization](Enforcing-Authorization.md)
+2. [Configure your Roles and Users](Configure-UI-Roles-and-Users)
+3. [Testing and Enforcing Authorization](Enforcing-Authorization)
 
 The following sections describe the UI package's management pages.
 
-- [Role Management Pages](UI-Role-Management-Page.md)
-- [User Management Pages](UI-User-Management-Page.md)
+- [Role Management Pages](UI-Role-Management-Page)
+- [User Management Pages](UI-User-Management-Page)
