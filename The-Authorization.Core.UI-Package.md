@@ -12,5 +12,5 @@ The following steps can be used to install and configure the package.
 
 The following sections describe the UI package's management pages.
 
-- [Role Management Pages](UI-Role-Management-Page)
-- [User Management Pages](UI-User-Management-Page)
+* [The Role Management User Interface](Role-Management-User-Interface)
+* [The User Management User Interface](User-Management-User-Interface)
