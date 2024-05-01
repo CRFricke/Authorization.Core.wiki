@@ -8,5 +8,15 @@ Our sample web application specifies "Admin" for FriendlyAreaName. As a result, 
 Management page is located at `https://localhost:7214/Admin/Role/Index` (as seen in the screen capture 
 below).
 
+The following links are available on this page:
+
+|**Link**|**Action**|
+|---|---|
+|Create New| Displays the Create Role page which is used to configure a new Role.|
+|Edit|Displays the Edit Role page which is used to edit the associated Role.|
+|Details|Displays the Role Details page which is used to view the details of the associated Role.|
+|Delete|Displays the Delete Role page which can be used to delete the associated Role.|
+
+&nbsp;
 &nbsp;
 ![Role Management Page](images/RoleManagement.png)
