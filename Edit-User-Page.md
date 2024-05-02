@@ -1,7 +1,7 @@
 The Edit User page is used to make changes to a User account. You can change the User's personal information and assigned Roles.
 
 >[!IMPORTANT]
->When editing a system User (like "Administrator"), the assigned Roles cannot be changed; the list of Roles will be disabled.
+>When editing a system User (like "Administrator"), the assigned Roles cannot be changed; the list of Roles is disabled.
 
 >[!CAUTION]
 >You cannot assign the user any role that would give them more privileges than you have.
