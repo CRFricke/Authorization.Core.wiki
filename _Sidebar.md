@@ -2,7 +2,7 @@
 * ### [The Authorization.Core Package](The-Authorization.Core-Package)
   * ### [Installing the Authorization.Core package](Installing-the-Authorization.Core-package)
   * ### [Configuring Your Roles and Users](Configuring-Roles-and-Users)
-  * ### [Enforcing Authorization](Enforcing-Authorization)
+  * ### [Authorization API](Authorization-API)
 * ### [The Authorization.Core.UI Package](The-Authorization.Core.UI-Package)
   * ### [Installing the Authorization.Core.UI package](Installing-the-Authorization.Core.UI-package)
   * ### [Configuring Your Roles and Users](Configure-UI-Roles-and-Users)
