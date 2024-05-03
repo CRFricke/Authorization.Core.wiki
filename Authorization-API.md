@@ -97,11 +97,11 @@ The following methods are contained in the AuthorizationResult class.
 
 |Method|Description|
 |:---|:---|
-|[Success](#authorizationresult.success)|Returns an `AuthorizationResult` object indicating success.|
-|[Failed](#authorizationresult.failed)|Returns an `AuthorizationResult` object that describes a specified failure.|
-|[Elevation](#authorizationresult.elevation)|Returns an `AuthorizationResult` object that describes an elevation failure.|
-|[NoUserId](#authorizationresult.nouserid)|Returns an `AuthorizationResult` object that describes a no UserId failure.|
-|[SystemObject](#authorizationresult.systemobject)|Returns an `AuthorizationResult` object that describes a system object failure.|
+|[Success](#authorizationresultsuccess)|Returns an `AuthorizationResult` object indicating success.|
+|[Failed](#authorizationresultfailed)|Returns an `AuthorizationResult` object that describes a specified failure.|
+|[Elevation](#authorizationresultelevation)|Returns an `AuthorizationResult` object that describes an elevation failure.|
+|[NoUserId](#authorizationresultnouserid)|Returns an `AuthorizationResult` object that describes a no UserId failure.|
+|[SystemObject](#authorizationresultsystemobject)|Returns an `AuthorizationResult` object that describes a system object failure.|
 
 ### AuthorizationResult.Success
 Returns an `AuthorizationResult` object indicating success.
@@ -192,10 +192,10 @@ The following methods are contained in the AuthorizationFailure class.
 
 |Method|Description|
 |:---|:---|
-|[NotAuthorized](#authorizationfailure.notauthorized)|Returns a `AuthorizationFailure` object with a failure reason of "NotAuthorized".|
-|[Elevation](#authorizationfailure.elevation)|Returns a `AuthorizationFailure` object with a failure reason of "Elevation".|
-|[NoUserId](#authorizationfailure.nouserid)|Returns a `AuthorizationFailure` object with a failure reason of "NoUserId".|
-|[SystemObject](#authorizationfailure.systemobject)|Returns a `AuthorizationFailure` object with a failure reason of "SystemObject".|
+|[NotAuthorized](#authorizationfailurenotauthorized)|Returns a `AuthorizationFailure` object with a failure reason of "NotAuthorized".|
+|[Elevation](#authorizationfailureelevation)|Returns a `AuthorizationFailure` object with a failure reason of "Elevation".|
+|[NoUserId](#authorizationfailurenouserid)|Returns a `AuthorizationFailure` object with a failure reason of "NoUserId".|
+|[SystemObject](#authorizationfailuresystemobject)|Returns a `AuthorizationFailure` object with a failure reason of "SystemObject".|
 
 ### AuthorizationFailure.NotAuthorized
 Returns an `AuthorizationFailure` object with a failure reason of "NotAuthorized".
@@ -207,7 +207,7 @@ public static AuthorizationFailure NotAuthorized(IEnumerable<string>? failingCla
 #### Parameters
 |Property|Type|Description|
 |:---|:---|:---|
-|failingClaims|IEnumerable\<string>?|An optional collection of required claims that were not met.|
+|failingClaims|IEnumerable\<string>?|An optional collection of the required claims that were not met.|
 
 #### Returns
 An `AuthorizationResult` object that describes the NotAuthorized failure.
