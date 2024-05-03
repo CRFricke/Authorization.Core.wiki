@@ -56,7 +56,7 @@ Task<bool> IsAuthorizedAsync(ClaimsPrincipal principal, params string[] required
 _true_, if the user has the required claims; otherwise, _false_.
 
 ### RefreshUser
-Removes the `UserRoleCache` entry of the specified user.
+Removes the `UserRoleCache` entry of the specified user. It will be reloaded the next time it is required.
 
 #### Syntax
 ```csharp
@@ -69,7 +69,7 @@ void RefreshUser(string userId);
 |userId|The ID of the User whose `UserRoleCache` entry is to be removed.|
 
 ### RefreshRole
-Removes the `RoleClaimCache` entry of the specified role.
+Removes the `RoleClaimCache` entry of the specified role. It will be reloaded the next time it is required.
 
 #### Syntax
 ```csharp
@@ -80,3 +80,98 @@ void RefreshRole(string roleId);
 |Parameter|Description|
 |:---|:---|
 |roleId|The ID of the Role whose `RoleClaimCache` entry is to be removed.|
+
+# AuthorizationResult Class
+Represents the result of an authorization request.
+
+## Properties
+The AuthorizationResult Class contains the following properties.
+
+|Property|Type|Description|
+|:---|:---|:---|
+|Succeeded|bool|Indicates whether an [AuthorizeAsync](#authorizeasync) request succeeded or not.|
+|Failure|AuthorizationFailure?|If `Succeeded` is _false_, an [AuthorizationFailure](#authorizationfailure) object describing the failure; otherwise, _null_.|
+
+## Methods
+The following methods are contained in the AuthorizationResult class.
+
+|Method|Description|
+|:---|:---|
+|[Success](#success)|Returns an `AuthorizationResult` object indicating success.|
+|[Failed](#failed)|Returns an `AuthorizationResult` object that describes a specified failure.|
+|[Elevation](#elevation)|Returns an `AuthorizationResult` object that describes an elevation failure.|
+|[NoUserId](#nouserid)|Returns an `AuthorizationResult` object that describes a no UserId failure.|
+|[SystemObject](#systemobject)|Returns an `AuthorizationResult` object that describes a system object failure.|
+
+### Success
+Returns an `AuthorizationResult` object indicating success.
+
+#### Syntax
+```csharp
+public static AuthorizationResult Success();
+```
+#### Parameters
+None.
+
+#### Returns
+An `AuthorizationResult` object indicating success.
+
+### Failed
+Returns an `AuthorizationResult` object that describes a specified failure.
+
+#### Syntax
+```csharp
+public static AuthorizationResult Failed(IEnumerable<string>? failingClaims = null);
+```
+#### Parameters
+|Property|Type|Description|
+|:---|:---|:---|
+|failingClaims|IEnumerable\<string>?|An optional collection of the required claims that were not met.|
+
+#### Returns
+An `AuthorizationResult` object that describes the specified failure.
+
+### Elevation
+Returns an `AuthorizationResult` object indicating an attempt to elevate privileges.
+
+#### Syntax
+```csharp
+public static AuthorizationResult Elevation(IEnumerable<string>? failingClaims = null);
+```
+#### Parameters
+|Property|Type|Description|
+|:---|:---|:---|
+|failingClaims|IEnumerable\<string>?|An optional collection of the requested claims that would elevate privileges.|
+
+#### Returns
+An `AuthorizationResult` object that describes the Elevation failure.
+
+### NoUserId
+Returns an `AuthorizationResult` object indicating a failure to determine the current user.
+
+#### Syntax
+```csharp
+public static AuthorizationResult NoUserId(IEnumerable<string>? failingClaims = null);
+```
+#### Parameters
+|Property|Type|Description|
+|:---|:---|:---|
+|failingClaims|IEnumerable\<string>?|An optional collection of the requested claims.|
+
+#### Returns
+An `AuthorizationResult` object that describes the NoUserId failure.
+
+### SystemObject
+Returns an `AuthorizationResult` object indicating an attempt to update a system object.
+
+#### Syntax
+```csharp
+public static AuthorizationResult SystemObject(IEnumerable<string>? failingClaims = null);
+```
+#### Parameters
+|Property|Type|Description|
+|:---|:---|:---|
+|failingClaims|IEnumerable\<string>?|An optional collection of the requested claims.|
+
+#### Returns
+An `AuthorizationResult` object that describes the SystemObject failure.
