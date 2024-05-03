@@ -89,7 +89,7 @@ The AppClaimRequirement class contains the following properties.
 
 |Property|Type|Description|
 |:---|:---|:---|
-|ClaimValues|HashSet\<string>|The claim value(s) associated with the AuthorizationRequirement.|
+|ClaimValues|HashSet\<string>|The claim value(s) associated with the `AuthorizeAsync` request.|
 
 ## Constructors
 The AppClaimRequirement class has the following constructors.
@@ -105,7 +105,7 @@ public AppClaimRequirement(params string[] claimValues)
 |claimValues|string[]|The required claim value(s).|
 
 #### Returns
-The new `AppClaimRequirement` object that describes the specified failure.
+The new `AppClaimRequirement` object.
 
 # AuthorizationResult Class
 Represents the result of an authorization request.
