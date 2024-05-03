@@ -2,77 +2,71 @@
 
 The Authorization.Core package exposes the `IAuthorizationManager` interface which defines the following API methods and properties for controlling access to the resources of your application.
 
-## Methods
-|**Method**|**Description**|
-|:---|:---|
-|[AuthorizeAsync](#authorizeasync)|Returns an `AuthorizationResult` object that indicates whether the specified `ClaimsPrincipal` meets the specified claim requirements to access a specified resource.|
-|[IsAuthorizedAsync](#isauthorizedasync)|Returns an indication of whether the specified `ClaimsPrincipal` meets the specified claim requirements.|
-|[RefreshUser](#refreshuser)|Removes the `UserRoleCache` entry of the specified user.|
-|[RefreshRole](#refreshrole)|Removes the `RoleClaimCache` entry of the specified role.|
-
 ## Properties
-|**Property**|**Description**|
-|:---|:---|
-|DefinedClaims|Returns a list of all claims defined by the application.|
-|DefinedGuids|Returns a list of all `Guids` defined by the application.|
+|**Property**|Type|**Description**|
+|:---|:---|:---|
+|DefinedClaims|List\<string>|Returns a list of all claims defined by the application.|
+|DefinedGuids|List\<string>|Returns a list of all `Guids` defined by the application.|
 
-## AuthorizeAsync
+## Methods
+
+### AuthorizeAsync
 Returns an `AuthorizationResult` object that indicates whether the specified `ClaimsPrincipal` meets the specified claim requirements to access a specified resource. If no resource is specified, the method just verifies that the specified `ClaimsPrincipal` has been granted the specified claims.
 
-### Syntax
+#### Syntax
 ```csharp
 Task<AuthorizationResult> AuthorizeAsync(ClaimsPrincipal principal, AppClaimRequirement claimRequirement);
 Task<AuthorizationResult> AuthorizeAsync(ClaimsPrincipal principal, object resource, AppClaimRequirement claimRequirement);
 ```
-### Parameters
+#### Parameters
 |Parameter|Description|
 |:---|:---|
 |principal|A `ClaimsPrincipal` object representing the user being checked.|
 |resource|Optional. If specified, the resource being checked.|
 |claimRequirement|An `AppClaimRequirement` object that contains the claims required to access the specified resource.|
 
-### Returns
+#### Returns
 An `AuthorizationResult` object that indicates whether the user met the claim requirements to access the resource.
 
-## IsAuthorizedAsync
+### IsAuthorizedAsync
 Returns an `AuthorizationResult` object that indicates whether the specified `ClaimsPrincipal` meets the specified claim requirements to access a specified resource.
 
-### Syntax
+#### Syntax
 ```csharp
 Task<bool> IsAuthorizedAsync(ClaimsPrincipal principal, params string[] requiredClaims);
 ```
 
-### Parameters
+#### Parameters
 |Parameter|Description|
 |:---|:---|
 |principal|A `ClaimsPrincipal` object representing the user being checked.|
 |requiredClaims|The claims required for authorization to be granted.|
 
-### Returns
+#### Returns
 _true_, if the user has the required claims; otherwise, _false_.
 
-## RefreshUser
+### RefreshUser
 Removes the `UserRoleCache` entry of the specified user.
 
-### Syntax
+#### Syntax
 ```csharp
 void RefreshUser(string userId);
 ```
 
-### Parameters
+#### Parameters
 |Parameter|Description|
 |:---|:---|
 |userId|The ID of the User whose `UserRoleCache` entry is to be removed.|
 
-## RefreshRole
+### RefreshRole
 Removes the `RoleClaimCache` entry of the specified role.
 
-### Syntax
+#### Syntax
 ```csharp
 void RefreshRole(string roleId);
 ```
 
-### Parameters
+#### Parameters
 |Parameter|Description|
 |:---|:---|
 |roleId|The ID of the Role whose `RoleClaimCache` entry is to be removed.|
