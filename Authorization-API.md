@@ -90,20 +90,20 @@ The AuthorizationResult Class contains the following properties.
 |Property|Type|Description|
 |:---|:---|:---|
 |Succeeded|bool|Indicates whether an [AuthorizeAsync](#authorizeasync) request succeeded or not.|
-|Failure|AuthorizationFailure?|If `Succeeded` is _false_, an [AuthorizationFailure](#authorizationfailure) object describing the failure; otherwise, _null_.|
+|Failure|AuthorizationFailure?|If `Succeeded` is _false_, an [AuthorizationFailure](#authorizationfailure-class) object describing the failure; otherwise, _null_.|
 
 ## Methods
 The following methods are contained in the AuthorizationResult class.
 
 |Method|Description|
 |:---|:---|
-|[Success](#success)|Returns an `AuthorizationResult` object indicating success.|
-|[Failed](#failed)|Returns an `AuthorizationResult` object that describes a specified failure.|
-|[Elevation](#elevation)|Returns an `AuthorizationResult` object that describes an elevation failure.|
-|[NoUserId](#nouserid)|Returns an `AuthorizationResult` object that describes a no UserId failure.|
-|[SystemObject](#systemobject)|Returns an `AuthorizationResult` object that describes a system object failure.|
+|[Success](#authorizationresult.success)|Returns an `AuthorizationResult` object indicating success.|
+|[Failed](#authorizationresult.failed)|Returns an `AuthorizationResult` object that describes a specified failure.|
+|[Elevation](#authorizationresult.elevation)|Returns an `AuthorizationResult` object that describes an elevation failure.|
+|[NoUserId](#authorizationresult.nouserid)|Returns an `AuthorizationResult` object that describes a no UserId failure.|
+|[SystemObject](#authorizationresult.systemobject)|Returns an `AuthorizationResult` object that describes a system object failure.|
 
-### Success
+### AuthorizationResult.Success
 Returns an `AuthorizationResult` object indicating success.
 
 #### Syntax
@@ -116,7 +116,7 @@ None.
 #### Returns
 An `AuthorizationResult` object indicating success.
 
-### Failed
+### AuthorizationResult.Failed
 Returns an `AuthorizationResult` object that describes a specified failure.
 
 #### Syntax
@@ -131,7 +131,7 @@ public static AuthorizationResult Failed(IEnumerable<string>? failingClaims = nu
 #### Returns
 An `AuthorizationResult` object that describes the specified failure.
 
-### Elevation
+### AuthorizationResult.Elevation
 Returns an `AuthorizationResult` object indicating an attempt to elevate privileges.
 
 #### Syntax
@@ -146,7 +146,7 @@ public static AuthorizationResult Elevation(IEnumerable<string>? failingClaims =
 #### Returns
 An `AuthorizationResult` object that describes the Elevation failure.
 
-### NoUserId
+### AuthorizationResult.NoUserId
 Returns an `AuthorizationResult` object indicating a failure to determine the current user.
 
 #### Syntax
@@ -161,7 +161,7 @@ public static AuthorizationResult NoUserId(IEnumerable<string>? failingClaims = 
 #### Returns
 An `AuthorizationResult` object that describes the NoUserId failure.
 
-### SystemObject
+### AuthorizationResult.SystemObject
 Returns an `AuthorizationResult` object indicating an attempt to update a system object.
 
 #### Syntax
@@ -175,3 +175,85 @@ public static AuthorizationResult SystemObject(IEnumerable<string>? failingClaim
 
 #### Returns
 An `AuthorizationResult` object that describes the SystemObject failure.
+
+# AuthorizationFailure Class
+Describes the failure of an authorization request.
+
+## Properties
+The AuthorizationResult Class contains the following properties.
+
+|Property|Type|Description|
+|:---|:---|:---|
+|FailureReason|string?|A code that describes the reason for the failure.|
+|FailingClaims|string[]?|The missing claims that caused authorization to fail.|
+
+## Methods
+The following methods are contained in the AuthorizationResult class.
+
+|Method|Description|
+|:---|:---|
+|[NotAuthorized](#authorizationfailure.notauthorized)|Returns a `AuthorizationFailure` object with a failure reason of "NotAuthorized.|
+|[Elevation](#authorizationfailure.elevation)|Returns a `AuthorizationFailure` object with a failure reason of "Elevation"|
+|[NoUserId](#authorizationfailure.nouserid)|Returns a `AuthorizationFailure` object with a failure reason of "NoUserId"|
+|[SystemObject](#authorizationfailure.systemobject)|Returns a `AuthorizationFailure` object with a failure reason of "SystemObject"|
+
+### AuthorizationFailure.NotAuthorized
+Returns an `AuthorizationFailure` object with a failure reason of "NotAuthorized".
+
+#### Syntax
+```csharp
+public static AuthorizationFailure NotAuthorized(IEnumerable<string>? failingClaims = null);
+```
+#### Parameters
+|Property|Type|Description|
+|:---|:---|:---|
+|failingClaims|IEnumerable\<string>?|An optional collection of the required claims that were not met.|
+
+#### Returns
+An `AuthorizationResult` object that describes the NotAuthorized failure.
+
+### AuthorizationFailure.Elevation
+Returns an `AuthorizationFailure` object with a failure reason of "Elevation".
+
+#### Syntax
+```csharp
+public static AuthorizationFailure Elevation(IEnumerable<string>? failingClaims = null);
+```
+#### Parameters
+|Property|Type|Description|
+|:---|:---|:---|
+|failingClaims|IEnumerable\<string>?|An optional collection of the required claims that would elevate privileges.|
+
+#### Returns
+An `AuthorizationResult` object that describes the Elevation failure.
+
+### AuthorizationFailure.NoUserId
+Returns an `AuthorizationFailure` object with a failure reason of "NoUserId".
+
+#### Syntax
+```csharp
+public static AuthorizationFailure NoUserId(IEnumerable<string>? failingClaims = null);
+```
+#### Parameters
+|Property|Type|Description|
+|:---|:---|:---|
+|failingClaims|IEnumerable\<string>?|An optional collection of of the requested claims.|
+
+#### Returns
+An `AuthorizationResult` object that describes the NoUserId failure.
+
+### AuthorizationFailure.SystemObject
+Returns an `AuthorizationFailure` object with a failure reason of "SystemObject".
+
+#### Syntax
+```csharp
+public static AuthorizationFailure SystemObject(IEnumerable<string>? failingClaims = null);
+```
+#### Parameters
+|Property|Type|Description|
+|:---|:---|:---|
+|failingClaims|IEnumerable\<string>?|An optional collection of of the requested claims.|
+
+#### Returns
+An `AuthorizationResult` object that describes the SystemObject failure.
+	
