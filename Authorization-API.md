@@ -1,11 +1,15 @@
 The Authorization.Core package exposes the `IAuthorizationManager` interface which defines the following API methods and properties for controlling access to the resources of your application.
 
+## Methods
+
 |**Method**|**Description**|
 |:---|:---|
 |[AuthorizeAsync](#authorizeasync)|Returns an `AuthorizationResult` object that indicates whether the specified `ClaimsPrincipal` meets the specified claim requirements to access a specified resource.|
 |IsAuthorizedAsync|Returns an indication of whether the specified `ClaimsPrincipal` meets the specified claim requirements.|
 |RefreshUser|Removes the `UserRoleCache` entry of the specified user.|
 |RefreshRole|Removes the `RoleClaimCache` entry of the specified role.|
+
+## Properties
 
 |**Property**|**Description**|
 |:---|:---|
