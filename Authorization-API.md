@@ -15,13 +15,13 @@ The following methods are defined by the `IAuthorizationManager` interface.
 
 |Method|Description|
 |:---|:---|
-|[AuthorizeAsync](#authorizeasync)|Returns an `AuthorizationResult` object that indicates whether the specified user has the claims required to access the specified application resource.|
+|[AuthorizeAsync](#authorizeasync)|Returns an `AuthorizationResult` object that indicates whether the specified user has the claims required to access a specified application resource.|
 |[IsAuthorizedAsync](#isauthorizedasync)|Returns an indication of whether the specified user has been granted the specified claims.|
 |[RefreshUser](#refreshuser)|Removes the `UserRoleCache` entry of the specified user.|
 |[RefreshRole](#refreshrole)|Removes the `RoleClaimCache` entry of the specified role.|
 
 ### AuthorizeAsync
-Returns an `AuthorizationResult` object that indicates whether the specified `ClaimsPrincipal` meets the specified claim requirements to access a specified resource. If no resource is specified, the method just verifies that the specified `ClaimsPrincipal` has been granted the specified claims.
+Returns an `AuthorizationResult` object that indicates whether the user associated with the specified `ClaimsPrincipal` has the claims required to access a specified application resource. If no resource is specified, the method just verifies that the specified `ClaimsPrincipal` has been granted the specified claims.
 
 #### Syntax
 ```csharp
