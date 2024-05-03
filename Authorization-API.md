@@ -3,12 +3,22 @@
 The Authorization.Core package exposes the `IAuthorizationManager` interface which defines the following API methods and properties for controlling access to the resources of your application.
 
 ## Properties
-|**Property**|Type|**Description**|
+The following properties are defined by the `IAuthorizationManager` interface.
+
+|Property|Type|Description|
 |:---|:---|:---|
 |DefinedClaims|List\<string>|Returns a list of all claims defined by the application.|
 |DefinedGuids|List\<string>|Returns a list of all `Guids` defined by the application.|
 
 ## Methods
+The following methods are defined by the `IAuthorizationManager` interface.
+
+|Method|Description|
+|:---|:---|
+|[AuthorizeAsync](#authorizeasync)|Returns an `AuthorizationResult` object that indicates whether the specified user has the claims required to access the specified application resource.|
+|[IsAuthorizedAsync](#isauthorizedasync)|Returns an indication of whether the specified user has been granted the specified claims.|
+|[RefreshUser](#refreshuser)|Removes the `UserRoleCache` entry of the specified user.|
+|[RefreshRole](#refreshrole)|Removes the `RoleClaimCache` entry of the specified role.|
 
 ### AuthorizeAsync
 Returns an `AuthorizationResult` object that indicates whether the specified `ClaimsPrincipal` meets the specified claim requirements to access a specified resource. If no resource is specified, the method just verifies that the specified `ClaimsPrincipal` has been granted the specified claims.
@@ -29,7 +39,7 @@ Task<AuthorizationResult> AuthorizeAsync(ClaimsPrincipal principal, object resou
 An `AuthorizationResult` object that indicates whether the user met the claim requirements to access the resource.
 
 ### IsAuthorizedAsync
-Returns an `AuthorizationResult` object that indicates whether the specified `ClaimsPrincipal` meets the specified claim requirements to access a specified resource.
+Returns an indication of whether the specified `ClaimsPrincipal` has been granted the specified claims.
 
 #### Syntax
 ```csharp
