@@ -33,7 +33,7 @@ Task<AuthorizationResult> AuthorizeAsync(ClaimsPrincipal principal, object resou
 |:---|:---|
 |principal|A `ClaimsPrincipal` object representing the user being checked.|
 |resource|Optional. If specified, the resource being checked.|
-|claimRequirement|An `AppClaimRequirement` object that contains the claims required to access the specified resource.|
+|claimRequirement|An [AppClaimRequirement](#appclaimrequirement-class) object that contains the claims required to access the specified resource.|
 
 #### Returns
 An `AuthorizationResult` object that indicates whether the user met the claim requirements to access the resource.
@@ -81,11 +81,37 @@ void RefreshRole(string roleId);
 |:---|:---|
 |roleId|The ID of the Role whose `RoleClaimCache` entry is to be removed.|
 
+# AppClaimRequirement Class
+Contains the claim requirements for an [AuthorizeAsync](#authorizeasync) request.
+
+## Properties
+The AppClaimRequirement class contains the following properties.
+
+|Property|Type|Description|
+|:---|:---|:---|
+|ClaimValues|HashSet\<string>|The claim value(s) associated with the AuthorizationRequirement.|
+
+## Constructors
+The AppClaimRequirement class has the following constructors.
+
+#### Syntax
+```csharp
+public AppClaimRequirement(params string[] claimValues)
+```
+
+#### Parameters
+|Property|Type|Description|
+|:---|:---|:---|
+|claimValues|string[]|The required claim value(s).|
+
+#### Returns
+The new `AppClaimRequirement` object that describes the specified failure.
+
 # AuthorizationResult Class
 Represents the result of an authorization request.
 
 ## Properties
-The AuthorizationResult Class contains the following properties.
+The AuthorizationResult class contains the following properties.
 
 |Property|Type|Description|
 |:---|:---|:---|
@@ -110,6 +136,7 @@ Returns an `AuthorizationResult` object indicating success.
 ```csharp
 public static AuthorizationResult Success();
 ```
+
 #### Parameters
 None.
 
@@ -123,6 +150,7 @@ Returns an `AuthorizationResult` object that describes a specified failure.
 ```csharp
 public static AuthorizationResult Failed(IEnumerable<string>? failingClaims = null);
 ```
+
 #### Parameters
 |Property|Type|Description|
 |:---|:---|:---|
@@ -138,6 +166,7 @@ Returns an `AuthorizationResult` object indicating an attempt to elevate privile
 ```csharp
 public static AuthorizationResult Elevation(IEnumerable<string>? failingClaims = null);
 ```
+
 #### Parameters
 |Property|Type|Description|
 |:---|:---|:---|
@@ -153,6 +182,7 @@ Returns an `AuthorizationResult` object indicating a failure to determine the cu
 ```csharp
 public static AuthorizationResult NoUserId(IEnumerable<string>? failingClaims = null);
 ```
+
 #### Parameters
 |Property|Type|Description|
 |:---|:---|:---|
@@ -168,6 +198,7 @@ Returns an `AuthorizationResult` object indicating an attempt to update a system
 ```csharp
 public static AuthorizationResult SystemObject(IEnumerable<string>? failingClaims = null);
 ```
+
 #### Parameters
 |Property|Type|Description|
 |:---|:---|:---|
@@ -180,7 +211,7 @@ An `AuthorizationResult` object that describes the SystemObject failure.
 Describes the failure of an authorization request.
 
 ## Properties
-The AuthorizationFailure Class contains the following properties.
+The AuthorizationFailure class contains the following properties.
 
 |Property|Type|Description|
 |:---|:---|:---|
@@ -204,6 +235,7 @@ Returns an `AuthorizationFailure` object with a failure reason of "NotAuthorized
 ```csharp
 public static AuthorizationFailure NotAuthorized(IEnumerable<string>? failingClaims = null);
 ```
+
 #### Parameters
 |Property|Type|Description|
 |:---|:---|:---|
@@ -219,6 +251,7 @@ Returns an `AuthorizationFailure` object with a failure reason of "Elevation".
 ```csharp
 public static AuthorizationFailure Elevation(IEnumerable<string>? failingClaims = null);
 ```
+
 #### Parameters
 |Property|Type|Description|
 |:---|:---|:---|
@@ -234,6 +267,7 @@ Returns an `AuthorizationFailure` object with a failure reason of "NoUserId".
 ```csharp
 public static AuthorizationFailure NoUserId(IEnumerable<string>? failingClaims = null);
 ```
+
 #### Parameters
 |Property|Type|Description|
 |:---|:---|:---|
@@ -249,6 +283,7 @@ Returns an `AuthorizationFailure` object with a failure reason of "SystemObject"
 ```csharp
 public static AuthorizationFailure SystemObject(IEnumerable<string>? failingClaims = null);
 ```
+
 #### Parameters
 |Property|Type|Description|
 |:---|:---|:---|
@@ -256,4 +291,3 @@ public static AuthorizationFailure SystemObject(IEnumerable<string>? failingClai
 
 #### Returns
 An `AuthorizationResult` object that describes the SystemObject failure.
-	
