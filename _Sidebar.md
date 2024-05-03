@@ -4,6 +4,7 @@
   * ### [Configuring Your Roles and Users](Configuring-Roles-and-Users)
   * ### [Authorization API](Authorization-API)
     * ### [IAuthorizationManager Interface](Authorization-API#iauthorizationmanager-interface)
+    * ### [AuthorizationResult Class](Authorization-API#authorizationResult-class)
 * ### [The Authorization.Core.UI Package](The-Authorization.Core.UI-Package)
   * ### [Installing the Authorization.Core.UI package](Installing-the-Authorization.Core.UI-package)
   * ### [Configuring Your Roles and Users](Configure-UI-Roles-and-Users)
