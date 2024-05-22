@@ -7,6 +7,7 @@
     * ### [AppClaimRequirement Class](Authorization-API#appclaimrequirement-class)
     * ### [AuthorizationResult Class](Authorization-API#authorizationresult-class)
     * ### [AuthorizationFailure Class](Authorization-API#authorizationfailure-class)
+  * ### [Custom Authorization Processing](Custom-Authorization-for-Resources)
 * ### [The Authorization.Core.UI Package](The-Authorization.Core.UI-Package)
   * ### [Installing the Authorization.Core.UI package](Installing-the-Authorization.Core.UI-package)
   * ### [Configuring Your Roles and Users](Configure-UI-Roles-and-Users)
