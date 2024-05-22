@@ -32,7 +32,7 @@ Task<AuthorizationResult> AuthorizeAsync(ClaimsPrincipal principal, object resou
 |Parameter|Description|
 |:---|:---|
 |principal|A `ClaimsPrincipal` object representing the user being checked.|
-|resource|Optional. If specified, the resource being checked.|
+|resource|Optional. If specified, the resource being checked. The supplied resource must implement the [IRequiresAuthorization](#irequiresauthorization-interface) interface.|
 |claimRequirement|An [AppClaimRequirement](#appclaimrequirement-class) object that contains the claims required to access the specified resource.|
 
 #### Returns
@@ -81,6 +81,17 @@ void RefreshRole(string roleId);
 |:---|:---|
 |roleId|The ID of the Role whose `RoleClaimCache` entry is to be removed.|
 
+# IRequiresAuthorization Interface
+Identifies a resource that requires authorization.
+
+## Properties
+The IRequiresAuthorization Interface contains the following properties.
+
+|Property|Type|Description|
+|:---|:---|:---|
+|Id|string|The ID (database key) of the resource requiring authorization.|
+|Name|string?|The name of the resource requiring authorization.|
+
 # AppClaimRequirement Class
 Contains the claim requirements for an [AuthorizeAsync](#authorizeasync) request.
 
@@ -100,7 +111,7 @@ public AppClaimRequirement(params string[] claimValues)
 ```
 
 #### Parameters
-|Property|Type|Description|
+|Parameter|Type|Description|
 |:---|:---|:---|
 |claimValues|string[]|The required claim value(s).|
 

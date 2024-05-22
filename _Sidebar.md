@@ -4,6 +4,7 @@
   * ### [Configuring Your Roles and Users](Configuring-Roles-and-Users)
   * ### [Authorization API](Authorization-API)
     * ### [IAuthorizationManager Interface](Authorization-API#iauthorizationmanager-interface)
+    * ### [IRequiresAuthorization Interface](Authorization-API#irequiresauthorization-interface)
     * ### [AppClaimRequirement Class](Authorization-API#appclaimrequirement-class)
     * ### [AuthorizationResult Class](Authorization-API#authorizationresult-class)
     * ### [AuthorizationFailure Class](Authorization-API#authorizationfailure-class)
