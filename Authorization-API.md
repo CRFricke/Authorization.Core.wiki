@@ -81,16 +81,95 @@ void RefreshRole(string roleId);
 |:---|:---|
 |roleId|The ID of the Role whose `RoleClaimCache` entry is to be removed.|
 
+
+
+# IAuthorizationServices Interface
+Defines the service methods exposed by the `AuthorizationManager` class.
+
+## Methods
+The following methods are defined by the `IAuthorizationServices` interface.
+
+|Method|Description|
+|:---|:---|
+|[GetRoleClaimsAsync](#getroleclaimsasync)|Returns the claims associated with the specified Roles.|
+|[GetUserRolesAsync](#getuserrolesasync)|Returns the IDs of any Roles assigned to the specified user.|
+
+### GetRoleClaimsAsync
+Returns the claims associated with the specified Roles.
+
+#### Syntax
+```csharp
+Task<HashSet<string>> GetRoleClaimsAsync(string roleId);
+Task<HashSet<string>> GetRoleClaimsAsync(HashSet<string> roleIds);
+```
+
+#### Parameters
+|Parameter|Description|
+|:---|:---|
+|roleId|The ID (database key) of the Role whose claims are to be retrieved.|
+|roleIds|A `HashSet` containing the IDs of the Roles whose claims are to be retrieved.|
+
+#### Returns
+A `HashSet` containing the claims associated with the specified Roles.
+
+### GetUserRolesAsync
+Returns the IDs of any Roles assigned to the specified user.
+
+#### Syntax
+```csharp
+Task<HashSet<string>> GetUserRolesAsync(string userId);
+```
+
+#### Parameters
+|Parameter|Description|
+|:---|:---|
+|userId|The Id (database key) of the user whose Role IDs are to be returned.|
+
+#### Returns
+A `HashSet` containing the IDs of the Roles assigned to the specified user.
+
+
+
 # IRequiresAuthorization Interface
 Identifies a resource that requires authorization.
 
 ## Properties
-The IRequiresAuthorization Interface contains the following properties.
+The IRequiresAuthorization interface contains the following properties.
 
 |Property|Type|Description|
 |:---|:---|:---|
 |Id|string|The ID (database key) of the resource requiring authorization.|
 |Name|string?|The name of the resource requiring authorization.|
+
+
+
+# IResourceAuthorizationHandler Interface
+Classes that implement this interface perform additional authorization checks for a specified resource.
+
+## Methods
+The following methods are defined by the `IResourceAuthorizationHandler` interface.
+
+|Method|Description|
+|:---|:---|
+|[HandleAsync](#handleasync)|Called to handle any additional authorization checks required for a resource.|
+
+### HandleAsync
+Called to handle any additional authorization checks required for a resource.
+
+#### Syntax
+```csharp
+Task<AuthorizationResult> HandleAsync(ResourceAuthorizationHandlerContext context);
+```
+
+#### Parameters
+|Parameter|Description|
+|:---|:---|
+|context|A [ResourceAuthorizationHandlerContext](#ResourceAuthorizationHandlerContext-Class) object that provides context for the authorization check.|
+
+#### Returns
+An [AuthorizationResult](#AuthorizationResult-Class) object describing the result of the authorization check.
+
+
 
 # AppClaimRequirement Class
 Contains the claim requirements for an [AuthorizeAsync](#authorizeasync) request.
@@ -117,6 +196,8 @@ public AppClaimRequirement(params string[] claimValues)
 
 #### Returns
 The new `AppClaimRequirement` object.
+
+
 
 # AuthorizationResult Class
 Represents the result of an authorization request.
@@ -218,6 +299,8 @@ public static AuthorizationResult SystemObject(IEnumerable<string>? failingClaim
 #### Returns
 An `AuthorizationResult` object that describes the SystemObject failure.
 
+
+
 # AuthorizationFailure Class
 Describes the failure of an authorization request.
 
@@ -302,3 +385,7 @@ public static AuthorizationFailure SystemObject(IEnumerable<string>? failingClai
 
 #### Returns
 An `AuthorizationResult` object that describes the SystemObject failure.
+
+
+
+# ResourceAuthorizationHandlerContext Class
