@@ -16,5 +16,5 @@ Otherwise, you can use the following steps to install, configure, and use the Co
 
 1. [Install the Authorization.Core package](Installing-the-Authorization.Core-package)
 2. [Configure your Roles and Users](Configuring-Roles-and-Users)
-3. [Authorization API](Authorization-API)
+3. [The Authorization API](Authorization-API)
 4. [Custom Authorization Processing](Custom-Authorization-for-Resources)
