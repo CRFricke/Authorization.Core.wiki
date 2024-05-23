@@ -5,8 +5,8 @@ The `AuthorizationResult` class contains the following properties.
 
 |Property|Type|Description|
 |:---|:---|:---|
-|Succeeded|bool|Indicates whether an [AuthorizeAsync](#authorizeasync) request succeeded or not.|
-|Failure|AuthorizationFailure?|If `Succeeded` is _false_, an [AuthorizationFailure](#authorizationfailure-class) object describing the failure; otherwise, _null_.|
+|Succeeded|bool|Indicates whether an [AuthorizeAsync](IAuthorizationManager-Interface#authorizeasync) request succeeded or not.|
+|Failure|AuthorizationFailure?|If `Succeeded` is _false_, an [AuthorizationFailure](AuthorizationFailure-Class) object describing the failure; otherwise, _null_.|
 
 ## Methods
 The following methods are contained in the AuthorizationResult class.
