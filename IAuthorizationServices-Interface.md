@@ -1,4 +1,5 @@
-The `IAuthorizationServices` interface defines the service methods exposed by the `AuthorizationManager`.
+The `IAuthorizationServices` interface defines the service methods exposed by the `AuthorizationManager` for use by 
+[IResourceAuthorizationHandler](IResourceAuthorizationHandler-Interface) implementations.
 
 ## Methods
 The following methods are defined by the.
