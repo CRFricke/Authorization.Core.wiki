@@ -8,7 +8,7 @@ The `AppClaimRequirement` class contains the following properties.
 |ClaimValues|HashSet\<string>|The claim value(s) associated with the [AuthorizeAsync](IAuthorizationManager-Interface#AuthorizeAsync) request.|
 
 ## Constructors
-The AppClaimRequirement class has the following constructors.
+The `AppClaimRequirement` class has the following constructor.
 
 #### Syntax
 ```csharp
@@ -22,4 +22,3 @@ public AppClaimRequirement(params string[] claimValues)
 
 #### Returns
 The new `AppClaimRequirement` object.
-
