@@ -5,10 +5,11 @@ The following methods are defined by the `IResourceAuthorizationHandler` interfa
 
 |Method|Description|
 |:---|:---|
-|[HandleAsync](#handleasync)|Called to handle any additional authorization checks required for a resource.|
+|[HandleAsync](#HandleAsync)|Called to handle any additional authorization checks required for a resource.|
 
 ### HandleAsync
 Called to handle any additional authorization checks required for a resource.
+This method is called after all initial `AuthorizationManager` checks have passed.
 
 #### Syntax
 ```csharp

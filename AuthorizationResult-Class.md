@@ -13,13 +13,13 @@ The following methods are contained in the AuthorizationResult class.
 
 |Method|Description|
 |:---|:---|
-|[Success](#authorizationresultsuccess)|Returns an `AuthorizationResult` object indicating success.|
-|[Failed](#authorizationresultfailed)|Returns an `AuthorizationResult` object that describes a specified failure.|
-|[Elevation](#authorizationresultelevation)|Returns an `AuthorizationResult` object that describes an elevation failure.|
-|[NoUserId](#authorizationresultnouserid)|Returns an `AuthorizationResult` object that describes a no UserId failure.|
-|[SystemObject](#authorizationresultsystemobject)|Returns an `AuthorizationResult` object that describes a system object failure.|
+|[Success](#AuthorizationResultSuccess)|Returns an `AuthorizationResult` object indicating success.|
+|[Failed](#AuthorizationResultFailed)|Returns an `AuthorizationResult` object that describes a specified failure.|
+|[Elevation](#AuthorizationResultElevation)|Returns an `AuthorizationResult` object that describes an elevation failure.|
+|[NoUserId](#AuthorizationResultNoUserid)|Returns an `AuthorizationResult` object that describes a no UserId failure.|
+|[SystemObject](#AuthorizationResultSystemObject)|Returns an `AuthorizationResult` object that describes a system object failure.|
 
-### AuthorizationResult.Success
+### Success
 Returns an `AuthorizationResult` object indicating success.
 
 #### Syntax
