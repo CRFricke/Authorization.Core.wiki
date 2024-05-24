@@ -2,10 +2,9 @@ By default, the Authorization.Core package ensures that the current user has bee
 claim(s) specified in an [AuthorizeAsync](IAuthorizationManager-Interface#AuthorizeAsync) method call.
 Sometimes additional requirements exist for a resource.
 
-For example, the current user must not be allowed to assign an application role they don't have 
-to a different user.
-This could lead to a user with both `User.Create` and `User.UpdateClaims` privileges being able 
-to log in as a new user with elevated privileges.
+For example, the current user must not be allowed to assign an application claim they don't have 
+to an application role.
+This could lead to the current user having elevated privileges.
 
 The following section describes how to add support for these additional authorization requirements.
 
@@ -29,7 +28,7 @@ If all the checks succeed, return [AuthorizationResult.Success()](AuthorizationR
 Otherwise return [AuthorizationResult.Failed()](AuthorizationResult-Class#AuthorizationResultFailed)
 with the AppClaims that were not satisfied.
 
-The code below is the `ResourceAuthorizationHandler` for `AuthRoles`.
+The code below is the `ResourceAuthorizationHandler` for `AuthRole` entity resources.
 
 ```csharp
 public class RoleAuthorizationHandler<TRole> : IResourceAuthorizationHandler<TRole>
@@ -52,7 +51,7 @@ public class RoleAuthorizationHandler<TRole> : IResourceAuthorizationHandler<TRo
             return AuthorizationResult.Success();
         }
 
-        // Principal.UserId() is verified before the ResourceHandler is called.
+        // Principal.UserId() is verified before the ResourceAuthorizationHandler is called.
         var principalId = context.Principal.UserId()!;
 
         var principalRoles = await context.AuthorizationServices.GetUserRolesAsync(principalId);
