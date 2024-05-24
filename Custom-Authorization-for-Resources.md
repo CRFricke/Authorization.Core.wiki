@@ -74,3 +74,14 @@ public class RoleAuthorizationHandler<TRole> : IResourceAuthorizationHandler<TRo
     }
 }
 ```
+
+Finally, you register the `ResourceAuthorizationHandler` in Startup.cs (Program.cs in .Net 6.0+)
+
+```csharp
+    var roleType = builder.RoleType ?? typeof(AuthRole);
+
+    builder.Services.AddSingleton(
+        typeof(IResourceAuthorizationHandler<>).MakeGenericType(roleType),
+        typeof(RoleAuthorizationHandler<>).MakeGenericType(roleType)
+        );
+```
