@@ -19,7 +19,7 @@ The following methods are contained in the AuthorizationResult class.
 |[NoUserId](#AuthorizationResultNoUserid)|Returns an `AuthorizationResult` object that describes a no UserId failure.|
 |[SystemObject](#AuthorizationResultSystemObject)|Returns an `AuthorizationResult` object that describes a system object failure.|
 
-### Success
+### AuthorizationResult.Success
 Returns an `AuthorizationResult` object indicating success.
 
 #### Syntax
