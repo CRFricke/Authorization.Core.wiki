@@ -1,4 +1,4 @@
-![Authorization.Core](https://github.com/CRFricke/Authorization.Core/blob/master/assets/icon.png)
+![Authorization.Core](https://github.com/CRFricke/Authorization.Core/blob/master/icon.png)
 
 ## Welcome to the Authorization.Core repository wiki
 
